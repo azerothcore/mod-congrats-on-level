@@ -65,6 +65,7 @@ config file for quick modifications.
 
 #include "Configuration/Config.h"
 #include "Chat.h"
+#include "DatabaseEnv.h"
 #include "Player.h"
 #include "ScriptMgr.h"
 #include "WorldSessionMgr.h"
